@@ -924,6 +924,12 @@ h4 {
         margin-top: var(--spacing-sm);
     }
 
+    .nav-cta {
+        background: none !important;
+        color: var(--color-primary) !important;
+        padding: var(--spacing-sm) 0 !important;
+    }
+
     .nav-toggle {
         display: flex;
         order: 3;
