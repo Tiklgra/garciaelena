@@ -250,9 +250,16 @@ h4 {
     font-size: 0.8rem;
     letter-spacing: 1px;
     text-transform: uppercase;
+    margin-left: 1rem;
 }
 .nav-lang a {
     padding: 0.4rem 0.3rem;
+    color: var(--color-gray);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.nav-lang a:hover {
+    color: var(--color-primary);
 }
 .nav-lang a.active-lang {
     font-weight: 600;
@@ -919,6 +926,13 @@ h4 {
 
     .nav-toggle {
         display: flex;
+        order: 3;
+    }
+    
+    .nav-lang {
+        order: 2;
+        margin-left: auto;
+        margin-right: 1rem;
     }
 
     .hero-grid {
