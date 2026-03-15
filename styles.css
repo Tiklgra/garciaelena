@@ -246,6 +246,19 @@ h4 {
     background: var(--color-primary);
 }
 
+.nav-lang {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.nav-lang a {
+    padding: 0.4rem 0.3rem;
+}
+.nav-lang a.active-lang {
+    font-weight: 600;
+    color: var(--color-primary) !important;
+}
+
 .nav-toggle {
     display: none;
     flex-direction: column;
