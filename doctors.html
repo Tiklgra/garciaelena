@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Cookie Consent -->
+    <script src="js/cookie-consent.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Doctors | Elena García</title>
+    <meta name="description" content="Financial strategy for doctors in Germany. Optimize taxes, structure investments and build real wealth — without sacrificing more time.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --color-primary: #1C1C1C;
+            --color-accent: #8B7355;
+            --color-cream: #FAF9F6;
+            --color-gray: #6b7280;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--color-primary);
+            line-height: 1.6;
+        }
+        
+        .landing-nav {
+            padding: 1.5rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--color-primary);
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+        }
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+        .lang-switch {
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .lang-switch a {
+            color: var(--color-gray);
+            text-decoration: none;
+            padding: 0.4rem 0.6rem;
+            transition: color 0.3s;
+        }
+        .lang-switch a:hover {
+            color: var(--color-primary);
+        }
+        .lang-switch a.active {
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+        
+        .landing-hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 140px 2rem 80px;
+            background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.95)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600') center/cover no-repeat;
+        }
+        .landing-hero-content {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .hero-label {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            color: var(--color-accent);
+            margin-bottom: 1.5rem;
+        }
+        .landing-hero h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--color-primary);
+        }
+        .landing-hero h1 em {
+            font-style: italic;
+        }
+        .landing-hero .subtitle {
+            font-size: 1.15rem;
+            color: var(--color-gray);
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .landing-cta-box {
+            background: var(--color-primary);
+            color: white;
+            padding: 2.5rem 3rem;
+            border-radius: 4px;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+        .landing-cta-box h3 {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        .landing-cta-box p {
+            opacity: 0.85;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .btn-landing {
+            display: inline-block;
+            background: white;
+            color: var(--color-primary);
+            width: 100%;
+            padding: 1rem 2rem;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+        .btn-landing:hover {
+            background: var(--color-cream);
+        }
+        
+        .landing-section {
+            padding: 100px 2rem;
+        }
+        .landing-section.cream {
+            background: var(--color-cream);
+        }
+        .landing-section.dark {
+            background: var(--color-primary);
+            color: white;
+        }
+        .landing-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .section-label {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.75rem;
+            color: var(--color-accent);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .landing-section.dark .section-label {
+            color: rgba(255,255,255,0.6);
+        }
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 500;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .pain-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .pain-item {
+            padding: 2rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+        }
+        .pain-item:last-child {
+            border-bottom: none;
+        }
+        .pain-item h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+            color: var(--color-primary);
+        }
+        .pain-item p {
+            color: var(--color-gray);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+        
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        @media (max-width: 768px) {
+            .solution-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+        .solution-item {
+            text-align: center;
+        }
+        .solution-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 1.25rem;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .solution-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: white;
+            fill: none;
+            stroke-width: 1.5;
+        }
+        .solution-item h4 {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .solution-item p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+        
+        .quote-section {
+            padding: 80px 2rem;
+            background: white;
+        }
+        .quote-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 3rem;
+            align-items: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        @media (max-width: 768px) {
+            .quote-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .quote-image {
+                max-width: 250px;
+                margin: 0 auto;
+            }
+        }
+        .quote-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        .quote-content blockquote {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--color-primary);
+            margin: 0 0 1.5rem;
+            line-height: 1.5;
+        }
+        .quote-content cite {
+            color: var(--color-gray);
+            font-size: 0.9rem;
+            font-style: normal;
+        }
+        
+        .final-cta {
+            background: var(--color-cream);
+            padding: 120px 2rem;
+            text-align: center;
+        }
+        .final-cta h2 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            color: var(--color-primary);
+        }
+        .final-cta p {
+            color: var(--color-gray);
+            margin-bottom: 3.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .btn-primary-landing {
+            display: inline-block;
+            background: var(--color-primary);
+            color: white;
+            padding: 1.25rem 3rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+        .btn-primary-landing:hover {
+            background: #333;
+        }
+        
+        .landing-footer {
+            background: var(--color-primary);
+            color: rgba(255,255,255,0.7);
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+        .landing-footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+        }
+        .landing-footer a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Nav -->
+    <nav class="landing-nav">
+        <a href="#" class="nav-logo">
+            <img src="images/logo.png" alt="Elena García" class="logo-img">
+            <span>Elena García</span>
+        </a>
+        <div class="lang-switch">
+            <a href="doctores.html">ES</a> | <a href="doctors.html" class="active">EN</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="landing-hero">
+        <div class="landing-hero-content">
+            <p class="hero-label">Financial Strategy for Doctors in Germany</p>
+            <h1>12 years of training.<br><em>What about your wealth?</em></h1>
+            <p class="subtitle">While you were doing residency and specialization, others were investing. Now you earn well as a Facharzt or Oberarzt, but between high taxes, a system you don't understand, and zero free time, your money still isn't working for you.</p>
+            
+            <div class="landing-cta-box">
+                <h3>Free initial analysis — 15 minutes</h3>
+                <p>We assess your situation, identify optimization opportunities, and determine if the program is right for you.</p>
+                <a href="https://calendly.com/info-i0c/new-meeting" class="btn-landing" target="_blank" rel="noopener">Book Free Call</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Section -->
+    <section class="landing-section cream">
+        <div class="landing-container">
+            <p class="section-label">The Problem</p>
+            <h2 class="section-title">What's happening with your money</h2>
+            
+            <ul class="pain-list">
+                <li class="pain-item">
+                    <h3>High taxes, no strategy</h3>
+                    <p>As a Facharzt or Oberarzt, you pay between 35% and 42% in taxes. There are specific legal deductions for your situation — but nobody has explained them because you don't have time to research.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>Years of lost income</h3>
+                    <p>While you were training, others were investing. Now you earn well, but compound interest doesn't wait. Every month without an investment strategy widens that gap.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>A financial system with no time to understand it</h3>
+                    <p>Steuerklasse, Rentenversicherung, Rürup, bAV, ETFs... You diagnose complex conditions, but between on-call shifts and rounds you don't have 20 hours to decode the German financial system.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>Idle money, advancing inflation</h3>
+                    <p>Your money collects dust in the Girokonto while losing value every month. Without a clear plan, saving becomes an illusion.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="landing-section dark">
+        <div class="landing-container">
+            <p class="section-label">The Solution</p>
+            <h2 class="section-title">Financial strategy adapted to your pace</h2>
+            
+            <div class="solution-grid">
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h4>Tax optimization</h4>
+                    <p>We analyze your situation and apply the deductions the system allows. Result: more money available to invest.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>Plan without wasting time</h4>
+                    <p>Efficient sessions. Clear plan. I know you work 50+ hours — I won't ask you to research for 10 hours between sessions.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <h4>Real guidance</h4>
+                    <p>I don't just tell you what to do — I walk with you through implementation. I'm also a foreigner in Germany and built +500k€ in assets here.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method -->
+    <section class="landing-section cream">
+        <div class="landing-container">
+            <p class="section-label">The Method</p>
+            <h2 class="section-title">4 phases to build wealth</h2>
+            
+            <ul class="pain-list">
+                <li class="pain-item">
+                    <h3>01 — Financial diagnosis</h3>
+                    <p>We assess your current situation: income, expenses, taxes, debts, insurance. We identify exactly where you're leaving money on the table.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>02 — Strategy design</h3>
+                    <p>We create a personalized plan: tax optimization, savings structure, elimination of unnecessary costs. Everything adapted to the German system and your reality as a healthcare professional.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>03 — Investment plan</h3>
+                    <p>We define your investment strategy: ETFs, funds, real estate, or a combination. With clear criteria, defined timelines, and controlled risk.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>04 — Wealth building</h3>
+                    <p>We implement the plan together and track progress. We adjust the strategy as your situation evolves. The goal: real long-term wealth.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Authority -->
+    <section class="landing-section">
+        <div class="landing-container" style="text-align: center;">
+            <p class="section-label">About me</p>
+            <h2 class="section-title">Elena García</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div>
+                    <p style="font-family: var(--font-heading); font-size: 2.2rem; color: var(--color-primary); margin: 0;">+10 years</p>
+                    <p style="color: var(--color-gray); font-size: 0.85rem;">living and working in Germany</p>
+                </div>
+                <div>
+                    <p style="font-family: var(--font-heading); font-size: 2.2rem; color: var(--color-primary); margin: 0;">+500k€</p>
+                    <p style="color: var(--color-gray); font-size: 0.85rem;">wealth built from scratch</p>
+                </div>
+                <div>
+                    <p style="font-family: var(--font-heading); font-size: 2.2rem; color: var(--color-primary); margin: 0;">IHK</p>
+                    <p style="color: var(--color-gray); font-size: 0.85rem;">officially certified in Germany</p>
+                </div>
+                <div>
+                    <p style="font-family: var(--font-heading); font-size: 2.2rem; color: var(--color-primary); margin: 0;">CFO</p>
+                    <p style="color: var(--color-gray); font-size: 0.85rem;">& entrepreneur in Düsseldorf</p>
+                </div>
+            </div>
+            <p style="color: var(--color-gray); max-width: 600px; margin: 2.5rem auto 0; line-height: 1.8; font-size: 0.95rem;">I arrived in Germany as an international professional, without understanding the financial system. Today I help other professionals walk the same path — with strategy, without the mistakes I made.</p>
+        </div>
+    </section>
+
+    <!-- Offer Details -->
+    <section class="landing-section cream">
+        <div class="landing-container">
+            <p class="section-label">The Program</p>
+            <h2 class="section-title">What's included</h2>
+            <p style="text-align: center; font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-accent); margin-top: -1.5rem; margin-bottom: 2.5rem;">starting at 1,750€ · 12 months</p>
+            
+            <ul class="pain-list">
+                <li class="pain-item">
+                    <h3>Duration: 12 months</h3>
+                    <p>Complete program to structure your finances, optimize taxes, and start investing with strategy.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>6 strategy sessions 1:1</h3>
+                    <p>Individual sessions where we analyze your situation, design your plan, and resolve every important financial decision.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>Ongoing support between sessions</h3>
+                    <p>Direct access for questions. If an important decision comes up, you don't have to wait for the next session.</p>
+                </li>
+                <li class="pain-item">
+                    <h3>Personalized action plan</h3>
+                    <p>A document with your complete strategy: tax optimization, savings structure, investment plan, and goals at 1, 3, and 5 years.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote-section">
+        <div class="quote-grid">
+            <div class="quote-image">
+                <img src="images/elena-speaking.jpg" alt="Elena García">
+            </div>
+            <div class="quote-content">
+                <blockquote>"I arrived in Germany without understanding the financial system. In less than three years, I structured my finances, optimized my tax burden, and built a portfolio of over half a million euros."</blockquote>
+                <cite>— Elena García, Financial Strategist · IHK Certified</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="landing-section">
+        <div class="landing-container">
+            <p class="section-label">Real Results</p>
+            <h2 class="section-title">What my clients say</h2>
+            
+            <div class="testimonials-embed" style="margin-top: 2rem;">
+                <iframe id="testimonialto-doctors" src="https://embed-v2.testimonial.to/carousel/all/business-communications-growth-strategies?id=43bd7984-4958-4c8e-8a8e-36bd036c9ba0" frameborder="0" scrolling="no" width="100%"></iframe>
+                <script type="text/javascript" src="https://testimonial.to/js/iframeResizer.min.js"></script>
+                <script type="text/javascript">iFrameResize({log: false, checkOrigin: false}, '#testimonialto-doctors');</script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="landing-container">
+            <h2>Ready for a strategy that works?</h2>
+            <p>In 15 minutes we analyze your situation, identify where you're losing money, and evaluate if the program is right for you. No commitment.</p>
+            <a href="https://calendly.com/info-i0c/new-meeting" class="btn-primary-landing" target="_blank" rel="noopener">Book My Free Call</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+        <p>© 2026 Elena García · T&E Thrive Partners UG (haftungsbeschränkt)</p>
+        <p style="margin-top: 0.5rem;"><a href="impressum.html">Legal Notice</a> · <a href="datenschutz.html">Privacy</a></p>
+    </footer>
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" style="display: none; position: fixed; bottom: 0; left: 0; right: 0; background: #1C1C1C; color: white; padding: 1.5rem 2rem; z-index: 9999; box-shadow: 0 -4px 20px rgba(0,0,0,0.15);">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+            <p style="margin: 0; flex: 1; min-width: 280px; font-size: 0.9rem; line-height: 1.6;">
+                We use cookies to analyze website usage and improve your experience. 
+                <a href="datenschutz.html" style="color: #8B7355; text-decoration: underline;">More information</a>
+            </p>
+            <div style="display: flex; gap: 0.75rem;">
+                <button onclick="cookieConsent.decline()" style="padding: 0.75rem 1.5rem; background: transparent; border: 1px solid white; color: white; cursor: pointer; font-size: 0.85rem;">Decline</button>
+                <button onclick="cookieConsent.accept()" style="padding: 0.75rem 1.5rem; background: white; border: none; color: #1C1C1C; cursor: pointer; font-size: 0.85rem; font-weight: 600;">Accept</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
